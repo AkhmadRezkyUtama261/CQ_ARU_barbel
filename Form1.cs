@@ -24,12 +24,20 @@ namespace PraktikumADO
                 "Data Source=EKYYY\\REZKY;Initial Catalog=DBAkademikADO;Integrated Security=True"
                 );
         }
-        private void button1_Click(object sender, EventArgs e)
+        private void btnHitungMhs_Click(object sender, EventArgs e)
         {
             try
             {
                 Koneksi();
-                conn.Open()
+                conn.Open();
+
+                MessageBox.Show("Koneksi ke database berhasil");
+
+                conn.Close();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
             }
         }
 
